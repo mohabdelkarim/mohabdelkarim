@@ -65,6 +65,10 @@
   </tr>
 </table>
 
+## Featured Project
+
+**[AI Paper Scout](https://mohabdelkarim.github.io/ai-paper-scout/)**: three AI papers worth reading, every week. It scans every new `cs.AI` and `cs.LG` paper on arXiv, ranks them with an LLM, and publishes short summaries. [Source code](https://github.com/mohabdelkarim/ai-paper-scout)
+
 ## GitHub Activity
 
 <div align="center">
